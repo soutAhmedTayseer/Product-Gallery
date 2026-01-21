@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">معرض المنتجات</string>
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+    <string name="title">العنوان</string>
+    <string name="_0_00">$0.00</string>
+    <string name="brand_name">اسم العلامة التجارية</string>
+    <string name="description_goes_here">الوصف هنا…</string>
+    <string name="Brand_Name">اسم العلامة التجارية</string>
+    <string name="this_is_a_detailed_description_of_the_product">هذا وصف تفصيلي للمنتج.</string>
+    <string name="_0_000">$0.00</string>
+    <string name="product_title">عنوان المنتج</string>
+    <string name="brand_Name">اسم العلامة التجارية</string>
+    <string name="todo">للقيام به</string>
+</resources>
