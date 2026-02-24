@@ -1,4 +1,4 @@
-package com.example.productgallery;
+package com.example.productgallery.model;
 
 import java.util.List;
 
